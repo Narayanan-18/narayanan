@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Studio | Premium Digital Agency</title>
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Creative Studio is a premium digital agency specializing in Web Design, UI/UX, Branding, and Digital Marketing. We craft high-impact digital experiences.">
+    <meta name="keywords" content="digital agency, web design, UI/UX design, branding, logo design, digital marketing, mobile app design">
+    
+    <!-- Google Fonts: Poppins & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo" id="logo-link">
+                <span class="logo-dot"></span>
+                Creative<span class="logo-accent">Studio</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li><a href="#team" class="nav-link">Team</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary btn-sm">Get in Touch</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu">
+        <ul class="mobile-nav-links">
+            <li><a href="#home" class="mobile-link">Home</a></li>
+            <li><a href="#about" class="mobile-link">About</a></li>
+            <li><a href="#services" class="mobile-link">Services</a></li>
+            <li><a href="#portfolio" class="mobile-link">Portfolio</a></li>
+            <li><a href="#testimonials" class="mobile-link">Testimonials</a></li>
+            <li><a href="#team" class="mobile-link">Team</a></li>
+            <li><a href="#contact" class="mobile-link">Contact</a></li>
+        </ul>
+        <div class="mobile-menu-action">
+            <a href="#contact" class="btn btn-primary btn-block">Get in Touch</a>
+        </div>
+    </div>
+
+    <!-- Home Section (Hero & Featured Services) -->
+    <section id="home" class="hero-section">
+        <!-- Animated Background Orbs -->
+        <div class="bg-orb orb-1"></div>
+        <div class="bg-orb orb-2"></div>
+        <div class="bg-orb orb-3"></div>
+        
+        <div class="section-container">
+            <div class="hero-content-wrapper">
+                <div class="hero-text-content">
+                    <div class="badge fade-in">Digital Experience Creators</div>
+                    <h1 class="hero-title fade-in">We craft high-performance <span class="gradient-text">digital identities.</span></h1>
+                    <p class="hero-subtitle fade-in">We are a premium creative agency design-focused, technology-driven, and result-oriented. We transform ambitious brands into industry leaders.</p>
+                    <div class="hero-buttons fade-in">
+                        <a href="#portfolio" class="btn btn-primary">View Our Work <i class="fa-solid fa-arrow-right icon-right"></i></a>
+                        <a href="#services" class="btn btn-secondary">Explore Services</a>
+                    </div>
+                    
+                    <div class="hero-stats fade-in">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="150">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="98">0</span><span class="stat-plus">%</span>
+                            <span class="stat-label">Client Satisfaction</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="25">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Industry Awards</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image-container fade-in">
+                    <div class="hero-image-card">
+                        <img src="images/hero_illustration.webp" alt="Creative Studio digital experience showcase" class="hero-img">
+                        <div class="floating-badge badge-top-right">
+                            <i class="fa-solid fa-bolt"></i>
+                            <span>UX Innovators</span>
+                        </div>
+                        <div class="floating-badge badge-bottom-left">
+                            <i class="fa-solid fa-trophy"></i>
+                            <span>Awwwards Winning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Featured Services Subsection -->
+            <div class="featured-services-wrapper">
+                <div class="featured-header">
+                    <div class="section-tag">Highlights</div>
+                    <h2>Core Specialities</h2>
+                </div>
+                <div class="featured-grid">
+                    <div class="featured-card">
+                        <div class="featured-card-icon">
+                            <i class="fa-solid fa-compass-drafting"></i>
+                        </div>
+                        <h3>Web Design</h3>
+                        <p>Stunning, bespoke websites designed to captivate your audience and deliver results.</p>
+                        <a href="#services" class="card-link">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                    <div class="featured-card">
+                        <div class="featured-card-icon">
+                            <i class="fa-solid fa-object-group"></i>
+                        </div>
+                        <h3>UI/UX Design</h3>
+                        <p>User-centric wireframes and prototypes that optimize engagement and usability.</p>
+                        <a href="#services" class="card-link">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                    <div class="featured-card">
+                        <div class="featured-card-icon">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                        </div>
+                        <h3>Mobile App Design</h3>
+                        <p>Beautiful interfaces for iOS and Android that users love to interact with.</p>
+                        <a href="#services" class="card-link">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section scroll-reveal">
+        <div class="section-container">
+            <div class="about-wrapper">
+                <div class="about-image-side">
+                    <div class="experience-badge">
+                        <span class="exp-num">10+</span>
+                        <span class="exp-text">Years of Excellence</span>
+                    </div>
+                    <div class="about-img-box">
+                        <div class="about-img-bg-blur"></div>
+                        <img src="images/about_illustration.webp" alt="Creative Studio team collaborating" class="about-img">
+                    </div>
+                </div>
+                
+                <div class="about-text-side">
+                    <div class="section-tag">About Us</div>
+                    <h2 class="section-title">We are digital architects building the future.</h2>
+                    <p class="about-desc">Founded in 2016, Creative Studio started with a simple belief: design can change how people feel about a business. Today, we are an integrated creative team helping companies build memorable digital platforms, scale applications, and communicate their stories with absolute clarity.</p>
+                    
+                    <!-- Story, Mission, Vision Tabs -->
+                    <div class="tabs-container">
+                        <div class="tabs-nav">
+                            <button class="tab-btn active" data-tab="story">Our Story</button>
+                            <button class="tab-btn" data-tab="mission">Mission</button>
+                            <button class="tab-btn" data-tab="vision">Vision</button>
+                        </div>
+                        <div class="tabs-content">
+                            <div class="tab-pane active" id="story">
+                                <p>We started in a small loft, armed with passion and coffee. Over a decade, we've developed into a global digital agency, partnering with fast-growing startups and Fortune 500 giants alike. Our evolution is defined by a continuous push to explore emerging tech and build human-centric digital products.</p>
+                            </div>
+                            <div class="tab-pane" id="mission">
+                                <p>Our mission is to create exceptional digital assets that deliver substantial business impact. We fuse data science with bold creative engineering to create products that perform seamlessly, look incredible, and solve complex user problems.</p>
+                            </div>
+                            <div class="tab-pane" id="vision">
+                                <p>Our vision is to define the next standard of web interactions. We aim to stay at the vanguard of web animation, UX patterns, and design innovation, transforming how brands connect, communicate, and grow on the digital frontier.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Why Choose Us Grid -->
+            <div class="why-choose-us">
+                <div class="text-center-wrapper">
+                    <div class="section-tag text-center">Why Creative Studio?</div>
+                    <h2 class="section-title text-center">The value we bring to your brand</h2>
+                </div>
+                <div class="why-grid">
+                    <div class="why-card">
+                        <div class="why-icon"><i class="fa-solid fa-chart-line"></i></div>
+                        <h4>Strategy First</h4>
+                        <p>We do not just jump into design. We analyze your market, users, and competitors to design a path to success.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <h4>Aesthetic Excellence</h4>
+                        <p>Our designs are bespoke, modern, and polished to perfection, ensuring your brand stands out in the noise.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon"><i class="fa-solid fa-gauge-high"></i></div>
+                        <h4>Optimized Performance</h4>
+                        <p>Every line of code is clean, responsive, and performance-tuned for lightning-fast speeds and high ranking.</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon"><i class="fa-solid fa-comments"></i></div>
+                        <h4>Collaborative Workflow</h4>
+                        <p>We work as an extension of your team. Transparent communication, sprint demos, and no hidden surprises.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section scroll-reveal">
+        <div class="section-container">
+            <div class="text-center-wrapper">
+                <div class="section-tag text-center">Our Capabilities</div>
+                <h2 class="section-title text-center">Services we offer to grow your business</h2>
+                <p class="section-subtitle text-center">We offer a wide spectrum of creative and technical services tailored to take your brand to the next level.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Website Design -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3>Website Design</h3>
+                    <p>Bespoke, responsive, and high-converting web designs that perfectly align with your brand strategy and goals.</p>
+                </div>
+                
+                <!-- UI/UX Design -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-bezier-curve"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>User research, user journey mapping, and clean wireframing to construct experiences that are intuitive and delightful.</p>
+                </div>
+                
+                <!-- Graphic Design -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                    <h3>Graphic Design</h3>
+                    <p>Captivating marketing collaterals, digital banners, and printed assets that capture eyes and communicate value.</p>
+                </div>
+                
+                <!-- Branding -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-circle-nodes"></i>
+                    </div>
+                    <h3>Branding</h3>
+                    <p>Comprehensive brand design and strategies including color systems, guidelines, voice, and positioning.</p>
+                </div>
+                
+                <!-- Logo Design -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-pen-nib"></i>
+                    </div>
+                    <h3>Logo Design</h3>
+                    <p>Timeless, memorable, and vector-perfect custom logos that reflect the core DNA of your company.</p>
+                </div>
+                
+                <!-- Social Media Design -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-hashtag"></i>
+                    </div>
+                    <h3>Social Media Design</h3>
+                    <p>Custom grids, templates, and dynamic visual assets optimized for Instagram, LinkedIn, and Twitter reach.</p>
+                </div>
+                
+                <!-- Digital Marketing -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-bullhorn"></i>
+                    </div>
+                    <h3>Digital Marketing</h3>
+                    <p>Targeted SEO, content strategy, paid campaigns, and performance marketing to scale your organic presence.</p>
+                </div>
+                
+                <!-- Mobile App Design -->
+                <div class="service-card">
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-mobile"></i>
+                    </div>
+                    <h3>Mobile App Design</h3>
+                    <p>Interactive, native-feeling, and pixel-perfect layouts designed explicitly for mobile interfaces.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio-section scroll-reveal">
+        <div class="section-container">
+            <div class="portfolio-header">
+                <div>
+                    <div class="section-tag">Recent Work</div>
+                    <h2 class="section-title">Explore our success stories</h2>
+                </div>
+                
+                <!-- Filter Controls -->
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="web">Web Design</button>
+                    <button class="filter-btn" data-filter="branding">Branding</button>
+                    <button class="filter-btn" data-filter="ui-ux">UI/UX</button>
+                    <button class="filter-btn" data-filter="marketing">Marketing</button>
+                </div>
+            </div>
+            
+            <div class="portfolio-grid" id="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-item show" data-category="web ui-ux">
+                    <div class="portfolio-img-box">
+                        <img src="images/portfolio_project1.webp" alt="Nexus E-Commerce Redesign Project" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <span class="project-tag">Web Design / UI/UX</span>
+                            <h3>Nexus E-Commerce</h3>
+                            <p>A full platform redesign resulting in a 40% increase in checkout conversions.</p>
+                            <a href="#" class="btn-project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="portfolio-item show" data-category="branding ui-ux">
+                    <div class="portfolio-img-box">
+                        <img src="images/portfolio_project2.webp" alt="Velo Fintech App Branding Project" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <span class="project-tag">Branding / UI/UX</span>
+                            <h3>Velo Fintech</h3>
+                            <p>Intuitive interface design and corporate brand guidelines for a digital banking app.</p>
+                            <a href="#" class="btn-project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="portfolio-item show" data-category="web">
+                    <div class="portfolio-img-box">
+                        <img src="images/portfolio_project3.webp" alt="Aether Real Estate Web App Project" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <span class="project-tag">Web Design</span>
+                            <h3>Aether Spaces</h3>
+                            <p>Interactive web experience for luxury, sustainable architectural properties.</p>
+                            <a href="#" class="btn-project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="portfolio-item show" data-category="marketing branding">
+                    <div class="portfolio-img-box">
+                        <img src="images/portfolio_project4.webp" alt="Zenix SaaS Product Launch Campaign" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <span class="project-tag">Marketing / Branding</span>
+                            <h3>Zenix Campaign</h3>
+                            <p>Strategic SaaS launch including interactive landing page and social media graphics.</p>
+                            <a href="#" class="btn-project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section scroll-reveal">
+        <div class="section-container">
+            <div class="text-center-wrapper">
+                <div class="section-tag text-center">Testimonials</div>
+                <h2 class="section-title text-center">What our clients say about us</h2>
+            </div>
+            
+            <div class="testimonials-slider-container">
+                <div class="testimonials-slider" id="testimonials-slider">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <p class="testimonial-text">"Working with Creative Studio was a game-changer for us. They turned our outdated SaaS product into an award-winning platform. Their design system and attention to detail are spectacular."</p>
+                        <div class="client-info">
+                            <div class="client-meta">
+                                <h4>Sarah Jenkins</h4>
+                                <span>CEO, Nexus Digital</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 2 -->
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <p class="testimonial-text">"Their UI/UX team redesigned our banking application. The workflow was super collaborative, and they hit every deadline. Our customer satisfaction numbers jumped instantly after launch."</p>
+                        <div class="client-info">
+                            <div class="client-meta">
+                                <h4>Marcus Vance</h4>
+                                <span>VP Product, Velo Finance</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 3 -->
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                        <p class="testimonial-text">"The branding and logo they delivered for Aether exceeded all our expectations. They didn't just build assets; they designed our narrative. Highly recommend their strategic design workshops."</p>
+                        <div class="client-info">
+                            <div class="client-meta">
+                                <h4>Elena Rostova</h4>
+                                <span>Marketing Director, Aether Spaces</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn" id="prev-testimonial" aria-label="Previous Testimonial"><i class="fa-solid fa-arrow-left"></i></button>
+                    <div class="slider-dots" id="slider-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                    <button class="slider-btn next-btn" id="next-testimonial" aria-label="Next Testimonial"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team-section scroll-reveal">
+        <div class="section-container">
+            <div class="text-center-wrapper">
+                <div class="section-tag text-center">Creative Minds</div>
+                <h2 class="section-title text-center">Meet the studio experts</h2>
+                <p class="section-subtitle text-center">A group of visual designers, engineers, and brand strategists committed to pushing creative boundaries.</p>
+            </div>
+            
+            <div class="team-grid">
+                <!-- Team Member 1 -->
+                <div class="team-card">
+                    <div class="team-img-box">
+                        <img src="images/team_member1.webp" alt="David Miller - Founder & Creative Director" class="team-img">
+                        <div class="team-socials">
+                            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>David Miller</h3>
+                        <span>Founder & Creative Director</span>
+                    </div>
+                </div>
+                
+                <!-- Team Member 2 -->
+                <div class="team-card">
+                    <div class="team-img-box">
+                        <img src="images/team_member2.webp" alt="Sophia Chen - Lead UI/UX Designer" class="team-img">
+                        <div class="team-socials">
+                            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Sophia Chen</h3>
+                        <span>Lead UI/UX Designer</span>
+                    </div>
+                </div>
+                
+                <!-- Team Member 3 -->
+                <div class="team-card">
+                    <div class="team-img-box">
+                        <img src="images/team_member3.webp" alt="Alex Mercer - Lead Developer" class="team-img">
+                        <div class="team-socials">
+                            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Alex Mercer</h3>
+                        <span>Lead Developer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section scroll-reveal">
+        <div class="section-container">
+            <div class="contact-wrapper">
+                <div class="contact-info-side">
+                    <div class="section-tag">Let's Connect</div>
+                    <h2 class="section-title">Ready to bring your ideas to life?</h2>
+                    <p class="contact-desc">Have a project in mind, need branding help, or simply want to say hello? Drop us a line. We reply within 24 business hours.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="contact-item-text">
+                                <span>Email Us</span>
+                                <a href="mailto:hello@creativestudio.com">hello@creativestudio.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="contact-item-text">
+                                <span>Call Us</span>
+                                <a href="tel:+1234567890">+1 (234) 567-890</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="contact-item-text">
+                                <span>Visit Office</span>
+                                <p>500 Innovation Way, Suite 100, San Francisco, CA 94107</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social-links">
+                        <span>Follow Us</span>
+                        <div class="social-icons">
+                            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-side">
+                    <div class="form-container">
+                        <h3>Send a Message</h3>
+                        <form id="contact-form">
+                            <div class="input-group">
+                                <input type="text" id="name" name="name" required placeholder=" ">
+                                <label for="name">Your Name</label>
+                            </div>
+                            <div class="input-group">
+                                <input type="email" id="email" name="email" required placeholder=" ">
+                                <label for="email">Your Email</label>
+                            </div>
+                            <div class="input-group">
+                                <input type="text" id="subject" name="subject" required placeholder=" ">
+                                <label for="subject">Subject</label>
+                            </div>
+                            <div class="input-group">
+                                <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                                <label for="message">Project details / Message</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit">
+                                Send Message <i class="fa-solid fa-paper-plane icon-right"></i>
+                            </button>
+                        </form>
+                        <div class="form-feedback" id="form-feedback">
+                            <div class="feedback-icon"><i class="fa-solid fa-circle-check"></i></div>
+                            <h4>Thank you, <span id="feedback-name"></span>!</h4>
+                            <p>Your message has been successfully received. We'll contact you shortly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <span class="logo-dot"></span>
+                        Creative<span class="logo-accent">Studio</span>
+                    </a>
+                    <p>Building award-winning digital experiences, brands, and platforms designed to leave a mark.</p>
+                </div>
+                
+                <div class="footer-links-grid">
+                    <div class="footer-link-group">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#portfolio">Our Work</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-link-group">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#testimonials">Reviews</a></li>
+                            <li><a href="#team">Our Team</a></li>
+                            <li><a href="#contact">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-link-group">
+                        <h4>Subscribe</h4>
+                        <p class="subscribe-text">Get creative insights and digital tips directly in your inbox.</p>
+                        <form class="subscribe-form" id="subscribe-form">
+                            <input type="email" placeholder="Your email address" required aria-label="Subscribe to newsletter">
+                            <button type="submit" aria-label="Subscribe button"><i class="fa-solid fa-chevron-right"></i></button>
+                        </form>
+                        <div class="subscribe-feedback" id="subscribe-feedback">Subscribed successfully!</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Creative Studio. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top-btn" id="scroll-top-btn" aria-label="Scroll to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Javascript -->
+    <script src="app.js"></script>
+</body>
+</html>
